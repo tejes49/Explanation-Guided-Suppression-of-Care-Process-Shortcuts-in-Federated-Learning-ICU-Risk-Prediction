@@ -1,0 +1,40 @@
+% Table 1: PhysioNet 2019 unseen-site AUROC
+\begin{tabular}{lllll}
+\toprule
+ & New unit (known system) & New system A → B & New system B → A & Average \\
+method &  &  &  &  \\
+\midrule
+FedAvg (state only) & 0.645 $\pm$ 0.003 & 0.619 $\pm$ 0.006 & 0.584 $\pm$ 0.002 & 0.616 $\pm$ 0.003 \\
+FedAvg (state+process) & 0.697 $\pm$ 0.003 & 0.601 $\pm$ 0.008 & 0.531 $\pm$ 0.019 & 0.610 $\pm$ 0.006 \\
+FedProx (state+process) & 0.696 $\pm$ 0.004 & 0.611 $\pm$ 0.017 & 0.532 $\pm$ 0.014 & 0.613 $\pm$ 0.009 \\
+Random ablation & 0.684 $\pm$ 0.002 & 0.608 $\pm$ 0.015 & 0.572 $\pm$ 0.034 & 0.621 $\pm$ 0.013 \\
+Ours & 0.696 $\pm$ 0.004 & 0.661 $\pm$ 0.007 & 0.556 $\pm$ 0.012 & 0.638 $\pm$ 0.003 \\
+\bottomrule
+\end{tabular}
+
+% Table 2: Synthetic new-hospital AUROC
+\begin{tabular}{ll}
+\toprule
+ & AUROC \\
+method &  \\
+\midrule
+FedAvg (all features) & 0.742 $\pm$ 0.024 \\
+Oracle (habits removed by hand) & 0.845 $\pm$ 0.011 \\
+Ours & 0.768 $\pm$ 0.030 \\
+Random ablation & 0.746 $\pm$ 0.051 \\
+\bottomrule
+\end{tabular}
+
+% Table 3: eICU demo unseen-region AUROC (avg of 4 regions)
+\begin{tabular}{ll}
+\toprule
+ & AUROC \\
+method &  \\
+\midrule
+FedAvg (state only) & 0.709 $\pm$ 0.016 \\
+FedAvg (state+process) & 0.757 $\pm$ 0.008 \\
+Ours & 0.744 $\pm$ 0.005 \\
+Random ablation & 0.747 $\pm$ 0.015 \\
+\bottomrule
+\end{tabular}
+

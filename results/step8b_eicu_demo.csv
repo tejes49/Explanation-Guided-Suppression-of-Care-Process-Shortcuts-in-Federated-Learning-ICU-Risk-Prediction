@@ -1,0 +1,81 @@
+held_out,method,seed,unseen
+Midwest,FedAvg (state only),0,0.6754573170731708
+Midwest,FedAvg (state only),1,0.7105945121951218
+Midwest,FedAvg (state only),2,0.703125
+Midwest,FedAvg (state only),3,0.6932926829268293
+Midwest,FedAvg (state only),4,0.6536585365853659
+Midwest,FedAvg (state+process),0,0.776219512195122
+Midwest,FedAvg (state+process),1,0.8089939024390245
+Midwest,FedAvg (state+process),2,0.7973323170731706
+Midwest,FedAvg (state+process),3,0.7537347560975609
+Midwest,FedAvg (state+process),4,0.7697408536585366
+Midwest,Random ablation,0,0.7946646341463414
+Midwest,Random ablation,1,0.7631859756097561
+Midwest,Random ablation,2,0.8032774390243903
+Midwest,Random ablation,3,0.7608993902439024
+Midwest,Random ablation,4,0.7878810975609757
+Midwest,Ours,0,0.790015243902439
+Midwest,Ours,1,0.8092987804878049
+Midwest,Ours,2,0.8008384146341464
+Midwest,Ours,3,0.785670731707317
+Midwest,Ours,4,0.7581554878048782
+Northeast,FedAvg (state only),0,0.6845180136319376
+Northeast,FedAvg (state only),1,0.6650438169425511
+Northeast,FedAvg (state only),2,0.7020447906523856
+Northeast,FedAvg (state only),3,0.6621226874391432
+Northeast,FedAvg (state only),4,0.6504381694255112
+Northeast,FedAvg (state+process),0,0.7458617332035054
+Northeast,FedAvg (state+process),1,0.7263875365141188
+Northeast,FedAvg (state+process),2,0.7750730282375852
+Northeast,FedAvg (state+process),3,0.7818889970788705
+Northeast,FedAvg (state+process),4,0.762414800389484
+Northeast,Random ablation,0,0.7361246348588121
+Northeast,Random ablation,1,0.7078870496592017
+Northeast,Random ablation,2,0.7692307692307692
+Northeast,Random ablation,3,0.7760467380720545
+Northeast,Random ablation,4,0.741966893865628
+Northeast,Ours,0,0.7585199610516066
+Northeast,Ours,1,0.7487828627069133
+Northeast,Ours,2,0.7896786757546251
+Northeast,Ours,3,0.7877312560856864
+Northeast,Ours,4,0.7692307692307692
+South,FedAvg (state only),0,0.7012460156476384
+South,FedAvg (state only),1,0.720370906983483
+South,FedAvg (state only),2,0.7171834250941757
+South,FedAvg (state only),3,0.7545638945233265
+South,FedAvg (state only),4,0.6980585337583309
+South,FedAvg (state+process),0,0.763184584178499
+South,FedAvg (state+process),1,0.7494204578383077
+South,FedAvg (state+process),2,0.7578962619530569
+South,FedAvg (state+process),3,0.7510141987829615
+South,FedAvg (state+process),4,0.7930310055056505
+South,Random ablation,0,0.748913358446827
+South,Random ablation,1,0.7342799188640974
+South,Random ablation,2,0.7413068675746161
+South,Random ablation,3,0.7587655751955954
+South,Random ablation,4,0.8019414662416691
+South,Ours,0,0.7223268617791945
+South,Ours,1,0.7126919733410605
+South,Ours,2,0.7063170095624457
+South,Ours,3,0.7264560996812517
+South,Ours,4,0.7600695450594032
+West,FedAvg (state only),0,0.7548821548821548
+West,FedAvg (state only),1,0.7698316498316499
+West,FedAvg (state only),2,0.7578451178451179
+West,FedAvg (state only),3,0.7779124579124579
+West,FedAvg (state only),4,0.7268686868686869
+West,FedAvg (state+process),0,0.734006734006734
+West,FedAvg (state+process),1,0.7142087542087542
+West,FedAvg (state+process),2,0.7224242424242424
+West,FedAvg (state+process),3,0.7186531986531987
+West,FedAvg (state+process),4,0.7446464646464648
+West,Random ablation,0,0.7107070707070707
+West,Random ablation,1,0.682020202020202
+West,Random ablation,2,0.7032996632996633
+West,Random ablation,3,0.7039730639730639
+West,Random ablation,4,0.7077441077441077
+West,Ours,0,0.6874074074074075
+West,Ours,1,0.6839057239057239
+West,Ours,2,0.7030303030303031
+West,Ours,3,0.6946801346801346
+West,Ours,4,0.6915824915824915

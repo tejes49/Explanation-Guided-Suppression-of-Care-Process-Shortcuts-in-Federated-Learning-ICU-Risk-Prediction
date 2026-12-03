@@ -1,0 +1,21 @@
+method,seed,new_hospital_auroc
+FedAvg (all features),0,0.7041397989319215
+Oracle (habits removed by hand),0,0.8284335358295971
+Random ablation,0,0.757116494009273
+Ours,0,0.7192070511545346
+FedAvg (all features),1,0.7669482581382068
+Oracle (habits removed by hand),1,0.8562841804683039
+Random ablation,1,0.8084906910336949
+Ours,1,0.7837587664191891
+FedAvg (all features),2,0.7435839982303316
+Oracle (habits removed by hand),2,0.8396810019985049
+Random ablation,2,0.7133327739553617
+Ours,2,0.7849786037925826
+FedAvg (all features),3,0.7574208591157744
+Oracle (habits removed by hand),3,0.8463120967156481
+Random ablation,3,0.7744511489467099
+Ours,3,0.7914590192637005
+FedAvg (all features),4,0.7388944067364716
+Oracle (habits removed by hand),4,0.8525137254447739
+Random ablation,4,0.6790178778261675
+Ours,4,0.7602426855541142
